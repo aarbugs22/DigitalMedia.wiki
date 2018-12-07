@@ -1,0 +1,1 @@
+![](https://github.com/aarbugs22/DigitalMedia/blob/master/Capture%20of%20SWOT%20Analysis.PNG)
