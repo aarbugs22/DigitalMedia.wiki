@@ -1,4 +1,4 @@
-# Artefact Designs
+# **Artefact Designs**
 ## Low Level Prototypes
 ### Main menu
 ![](https://raw.githubusercontent.com/aarbugs22/DigitalMedia/master/Menu.png)
