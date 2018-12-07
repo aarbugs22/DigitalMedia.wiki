@@ -1,1 +1,5 @@
-![](https://github.com/aarbugs22/DigitalMedia/blob/master/Heuristic%20Evaluation%20Worksheet%20-%20%20GROUP%20ONE.docx)
+![](https://github.com/aarbugs22/DigitalMedia/blob/master/1.PNG)
+![](https://github.com/aarbugs22/DigitalMedia/blob/master/2.PNG)
+![](https://github.com/aarbugs22/DigitalMedia/blob/master/3.PNG)
+![](https://github.com/aarbugs22/DigitalMedia/blob/master/4.PNG)
+![](https://github.com/aarbugs22/DigitalMedia/blob/master/5.PNG)
