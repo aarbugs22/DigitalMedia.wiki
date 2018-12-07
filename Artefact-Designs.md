@@ -1,6 +1,6 @@
 # Artefact Designs
 ## Low Level Prototypes
-![](https://github.com/aarbugs22/DigitalMedia/blob/master/UI%20Sketch.png)### Main menu
+### Main menu
 ![](https://raw.githubusercontent.com/aarbugs22/DigitalMedia/master/Menu.png)
 
 ### Sign without poster
