@@ -59,7 +59,7 @@ Aaron (Programmer) is going to edit the scripts for the prototype with help from
 ### Day/Night Cycle for the environment
 Light such as the lamps react with the day night/cycle they change colour with the time of day.
 ## Sprint Review - Report on what has been done and how: 
-Aaron and Jacob both worked on the bike script, and how it interacts with the poster. The Player can now pick up the posters when on the bike. General bug fixing by both Aaron and Jacob. Aaron worked on the inventory system, and if the player presses I the inventory will be displayed. Sharna worked on general level design, placement of trees, fences, and other assets. Dominic created additional assets in 3DS Max, such as the lamp, bush, mountain, watch tower, and mushroom.
+Aaron and Jacob both worked on the bike script, and how it interacts with the poster. The Player can now pick up the posters when on the bike. General bug fixing by both Aaron and Jacob. Aaron worked on the inventory system, and if the player presses I the inventory will be displayed. Sharna worked on general level design, placement of trees, fences, and other assets. Dominic created additional assets in 3DS Max, such as the lamp, bush, mountain, watch tower, and mushroom. Dominic(Artist) and Jacob(Designer) worked on the rotating day/night cycle.
 
 
 
