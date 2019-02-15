@@ -1,5 +1,5 @@
 # Production of Prototype 
-## Sprint 1 - Week 1 
+## Sprint 1  
 ### SCRUM Master for Sprint 1 - Sharna Patten-Walker
 ### Dates: 18/01/19 - 01/02/19
 ### Tasks set for the Sprint (Sprint Backlog):
@@ -46,6 +46,21 @@ Created and fixed the Menu system. There was a problem with the win condition, t
 Bug fixing 
 Created inventory system, that displays number of posters collected
 Fixed general design issues
+
+
+## Sprint 2 
+### SCRUM Master for Sprint 2 - Aaron Watts-Corfe
+### Dates: 01/02/19 - 15/02/19
+### Tasks for Sprint 
+### Assets
+More asset creation such as the gazebo, lamp, acorn, squirrel, rubbish, and gate, by Dominic (Artist) and Sharna (Designer). Fences being made my Sharna and Bushes made by Dominic.
+### Coding
+Aaron (Programmer) is going to edit the scripts for the prototype with help from Jacob (Designer)
+### Day/Night Cycle for the environment
+Light such as the lamps react with the day night/cycle they change colour with the time of day.
+## Sprint Review - Report on what has been done and how: 
+Aaron and Jacob both worked on the bike script, and how it interacts with the poster. The Player can now pick up the posters when on the bike. General bug fixing by both Aaron and Jacob. Aaron worked on the inventory system, and if the player presses I the inventory will be displayed. Sharna worked on general level design, placement of trees, fences, and other assets. Dominic created additional assets in 3DS Max, such as the lamp, bush, mountain, watch tower, and mushroom.
+
 
 
 
