@@ -29,7 +29,7 @@ Jacob (Designer) will focus on the design and the physics of the bike. How the b
 Aaron (Programmer), and Dominic (Artist) will focus on the bug fixing of the bike and how it’s possible to win.
 
 
-## Sprint Review - Report on what has been done and how: 
+### Sprint Review - Report on what has been done and how: 
 ### Sharna
 Sharna focused on level design and created assets, such as Bench Model, Bin, Fruit/Apple, Rocks, for the park environment using the program 3DsMax, as well as working on overall look and placement of assets in the park environment.
 Bug fixing 
@@ -58,7 +58,7 @@ More asset creation such as the gazebo, lamp, acorn, squirrel, rubbish, and gate
 Aaron (Programmer) is going to edit the scripts for the prototype with help from Jacob (Designer)
 ### Day/Night Cycle for the environment
 Light such as the lamps react with the day night/cycle they change colour with the time of day.
-## Sprint Review - Report on what has been done and how: 
+### Sprint Review - Report on what has been done and how: 
 Aaron and Jacob both worked on the bike script, and how it interacts with the poster. The Player can now pick up the posters when on the bike. General bug fixing by both Aaron and Jacob. Aaron worked on the inventory system, and if the player presses I the inventory will be displayed. Sharna worked on general level design, placement of trees, fences, and other assets. Dominic created additional assets in 3DS Max, such as the lamp, bush, mountain, watch tower, and mushroom. Dominic(Artist) and Jacob(Designer) worked on the rotating day/night cycle.
 
 # Digital Media - Bike Rental Service Beta Video
@@ -74,7 +74,7 @@ Sharna – Restroom/Other park facilities – More level Design
 Aaron – Bug Fixing. Working on the Inventory – to show the player how many posters collected – Particle Design – Weather 
 Jacob – Bug Fixing, optimise getting off bike- Particle Design – Weather
 
-## Sprint Review - Report on what has been done and how: 
+### Sprint Review - Report on what has been done and how: 
 Both Dominic and Sharna have made even further progress on the creation of new assets for the game, to help fill the previous empty environment. Meanwhile Aaron has finished creating the inventory to show how many posters have been collected and has now moved onto implementing weather using the particle system. Finally I have been further working on bug fixing, such as fixing a bug caused when dismounting the bike.
 
 ## Sprint 4  
