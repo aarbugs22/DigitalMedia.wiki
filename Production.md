@@ -63,3 +63,14 @@ Aaron and Jacob both worked on the bike script, and how it interacts with the po
 
 # Digital Media - Bike Rental Service Beta Video
 [Beta Video](https://youtu.be/v35xNzReW7g)
+
+## Sprint 1  
+### SCRUM Master for Sprint 4 - Sharna Patten-Walker
+### Dates: 18/01/19 - 01/02/19
+### Tasks set for the Sprint (Sprint Backlog):
+
+Dominic assigned to – Win condition for the prototype and Bug Fixing
+Jacob assigned to – Player Teleportation mechanic/Bike Movement
+Sharna assigned to – Level Design/ Modelling
+Aaron assigned to - Bug Fixing
+
