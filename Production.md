@@ -79,7 +79,7 @@ Both Dominic and Sharna have made even further progress on the creation of new a
 
 ## Sprint 4  
 ### SCRUM Master for Sprint 3- Dominic McNeil
-### Dates: 08/03/19 - 22/03/19
+### Dates: 01/03/19 - 15/03/19
 ### Tasks set for the Sprint (Sprint Backlog):
 Dominic assigned to – Finish making toilet block and fix general map layout alongside fixing by potential script bugs.
 Jacob assigned to – Fix lights on lamp and synchronise day and night cycle
