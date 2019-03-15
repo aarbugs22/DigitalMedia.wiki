@@ -78,12 +78,15 @@ Jacob – Bug Fixing, optimise getting off bike- Particle Design – Weather
 Both Dominic and Sharna have made even further progress on the creation of new assets for the game, to help fill the previous empty environment. Meanwhile Aaron has finished creating the inventory to show how many posters have been collected and has now moved onto implementing weather using the particle system. Finally I have been further working on bug fixing, such as fixing a bug caused when dismounting the bike.
 
 ## Sprint 4  
-### SCRUM Master for Sprint 3- Dominic McNeil
+### SCRUM Master for Sprint 4- Dominic McNeil
 ### Dates: 01/03/19 - 15/03/19
 ### Tasks set for the Sprint (Sprint Backlog):
 Dominic assigned to – Finish making toilet block and fix general map layout alongside fixing by potential script bugs.
 Jacob assigned to – Fix lights on lamp and synchronise day and night cycle
-Sharna assigned to – Finish the map layout and audio alongside finishing the watch tower
+Sharna assigned to – Finish the map layout and audio alongside finishing the remaining modelling
 Aaron assigned to - Bug Fixing and inventory system
+
+### Sprint Review - Report on what has been done and how: 
+
 
 
