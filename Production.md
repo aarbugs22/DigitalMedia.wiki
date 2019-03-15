@@ -89,5 +89,5 @@ Aaron - Bug Fixing and inventory system
 ### Sprint Review - Report on what has been done and how: 
 Dominic – Working with Jacob, audio files were synced to actions within the scene.
 Jacob – Syncing the audio, bug fixing, Lights.
-Sharna – Made the shop, made the framework for the presentation and did some general management within the GitHub.
+Sharna – Made the bike shop, made another poster to go on board, made the framework for the presentation and did some general management within the GitHub.
 Aaron - Bug Fixing and UI design and configuration.
