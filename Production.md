@@ -81,12 +81,13 @@ Both Dominic and Sharna have made even further progress on the creation of new a
 ### SCRUM Master for Sprint 4- Dominic McNeil
 ### Dates: 01/03/19 - 15/03/19
 ### Tasks set for the Sprint (Sprint Backlog):
-Dominic assigned to – Finish making toilet block and fix general map layout alongside fixing by potential script bugs.
-Jacob assigned to – Fix lights on lamp and synchronise day and night cycle
-Sharna assigned to – Finish the map layout and audio alongside finishing the remaining modelling
-Aaron assigned to - Bug Fixing and inventory system
+Dominic – Finish making toilet block and fix general map layout alongside fixing by potential script bugs.
+Jacob – Fix lights on lamp and synchronise day and night cycle
+Sharna – Finish the map layout and audio alongside finishing the remaining modelling
+Aaron - Bug Fixing and inventory system
 
 ### Sprint Review - Report on what has been done and how: 
-
-
-
+Dominic – Working with Jacob, audio files were synced to actions within the scene.
+Jacob – Syncing the audio, bug fixing, Lights.
+Sharna – Made the shop, made the framework for the presentation and did some general management within the GitHub.
+Aaron - Bug Fixing and UI design and configuration.
